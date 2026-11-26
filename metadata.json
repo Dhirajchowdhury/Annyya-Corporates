@@ -1,0 +1,6 @@
+{
+  "name": "Annya Corporate V1",
+  "description": "Corporate real-estate website foundation, design system, and monorepo architecture for Annya Corporate Pvt. Ltd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

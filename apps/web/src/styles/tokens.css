@@ -1,0 +1,147 @@
+/* ==========================================================================
+   ANNYA CORPORATE V1 – DESIGN SYSTEM TOKENS (PROVISIONAL BRAND PALETTE)
+   Light theme is the initial default (:root). Dark theme uses .dark on <html>.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* --- Brand Core (Provisional) --- */
+  --brand-navy: #174783;
+  --brand-navy-hover: #103563;
+  --brand-navy-active: #0B274A;
+  --brand-navy-subtle: #EBF1F8;
+  --brand-navy-text: #174783;
+
+  --brand-green: #75BD29;
+  --brand-green-hover: #64A520;
+  --brand-green-subtle: #EFF7E6;
+  --brand-green-text: #3F6E0E;
+
+  /* --- Canvas & Surfaces (60% / 30% Neutrals) --- */
+  --bg-canvas: #F5F7FA;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #FFFFFF;
+  --bg-surface-subtle: #EDF1F7;
+  --bg-surface-contrast: #172B45;
+  --bg-header: rgba(255, 255, 255, 0.92);
+
+  /* --- Typography Hierarchy --- */
+  --text-primary: #172B45;
+  --text-secondary: #3E526A;
+  --text-muted: #5C6F87;
+  --text-inverse: #F5F7FA;
+  --text-on-navy: #FFFFFF;
+  --text-on-green: #0E1F05;
+
+  /* --- Borders & Dividers --- */
+  --border-subtle: rgba(23, 43, 69, 0.1);
+  --border-strong: rgba(23, 43, 69, 0.22);
+  --border-focus: #174783;
+
+  /* --- Interactive States --- */
+  --state-hover-bg: rgba(23, 71, 131, 0.06);
+  --state-active-bg: rgba(23, 71, 131, 0.12);
+
+  /* --- Semantic Status (Accessible Contrast) --- */
+  --status-success: #2D6A12;
+  --status-success-bg: #EAF6E0;
+  --status-success-border: rgba(45, 106, 18, 0.25);
+
+  --status-warning: #8A5300;
+  --status-warning-bg: #FEF4E2;
+  --status-warning-border: rgba(138, 83, 0, 0.25);
+
+  --status-error: #B42318;
+  --status-error-bg: #FEECEB;
+  --status-error-border: rgba(180, 35, 24, 0.25);
+
+  --status-info: #174783;
+  --status-info-bg: #EBF1F8;
+  --status-info-border: rgba(23, 71, 131, 0.25);
+
+  /* --- Elevation --- */
+  --shadow-card: 0 1px 2px rgba(23, 43, 69, 0.05), 0 8px 24px -12px rgba(23, 43, 69, 0.1);
+  --shadow-elevated: 0 16px 40px -16px rgba(23, 43, 69, 0.18);
+
+  /* --- Radius Scale --- */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+
+  /* --- Responsive Typography Scale (clamp) --- */
+  --text-display: clamp(2.25rem, 4.2vw, 3.75rem);
+  --text-h1: clamp(1.875rem, 3.2vw, 2.875rem);
+  --text-h2: clamp(1.5rem, 2.4vw, 2.125rem);
+  --text-h3: clamp(1.25rem, 1.8vw, 1.5rem);
+  --text-h4: clamp(1.0625rem, 1.3vw, 1.25rem);
+  --text-body-lg: clamp(1.0625rem, 1.15vw, 1.1875rem);
+  --text-body: 1rem;
+  --text-body-sm: 0.875rem;
+  --text-label: 0.8125rem;
+  --text-caption: 0.75rem;
+}
+
+:root.dark,
+.dark {
+  color-scheme: dark;
+
+  /* --- Brand Core (Dark Mode Optical Balance) --- */
+  --brand-navy: #2A63AD;
+  --brand-navy-hover: #3673C2;
+  --brand-navy-active: #1D4D8C;
+  --brand-navy-subtle: rgba(42, 99, 173, 0.22);
+  --brand-navy-text: #85B7F4;
+
+  --brand-green: #75BD29;
+  --brand-green-hover: #86CD38;
+  --brand-green-subtle: rgba(117, 189, 41, 0.18);
+  --brand-green-text: #9AE04F;
+
+  /* --- Canvas & Surfaces (Derived from Dark Slate #172B45) --- */
+  --bg-canvas: #0B1626;
+  --bg-surface: #122236;
+  --bg-surface-elevated: #182D47;
+  --bg-surface-subtle: #1E3858;
+  --bg-surface-contrast: #08101C;
+  --bg-header: rgba(18, 34, 54, 0.92);
+
+  /* --- Typography Hierarchy --- */
+  --text-primary: #F2F5F9;
+  --text-secondary: #C5D1E0;
+  --text-muted: #96A8BF;
+  --text-inverse: #F2F5F9;
+  --text-on-navy: #FFFFFF;
+  --text-on-green: #0B1904;
+
+  /* --- Borders & Dividers --- */
+  --border-subtle: rgba(230, 238, 248, 0.14);
+  --border-strong: rgba(230, 238, 248, 0.28);
+  --border-focus: #85B7F4;
+
+  /* --- Interactive States --- */
+  --state-hover-bg: rgba(230, 238, 248, 0.08);
+  --state-active-bg: rgba(230, 238, 248, 0.15);
+
+  /* --- Semantic Status (Dark Mode Accessible) --- */
+  --status-success: #9AE04F;
+  --status-success-bg: rgba(117, 189, 41, 0.15);
+  --status-success-border: rgba(154, 224, 79, 0.34);
+
+  --status-warning: #F5B841;
+  --status-warning-bg: rgba(245, 184, 65, 0.15);
+  --status-warning-border: rgba(245, 184, 65, 0.34);
+
+  --status-error: #F98078;
+  --status-error-bg: rgba(249, 128, 120, 0.15);
+  --status-error-border: rgba(249, 128, 120, 0.34);
+
+  --status-info: #85B7F4;
+  --status-info-bg: rgba(133, 183, 244, 0.15);
+  --status-info-border: rgba(133, 183, 244, 0.34);
+
+  /* --- Elevation --- */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.32), 0 10px 28px -12px rgba(0, 0, 0, 0.5);
+  --shadow-elevated: 0 20px 48px -16px rgba(0, 0, 0, 0.7);
+}
